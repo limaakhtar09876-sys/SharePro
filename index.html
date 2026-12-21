@@ -12,9 +12,9 @@
   <meta property="og:title" content="SharePro — Android APK Download" />
   <meta property="og:description" content="SharePro অ্যাপের সর্বশেষ APK ডাউনলোড পেজ।" />
   <meta property="og:type" content="website" />
-  <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='315'%3E%3Crect width='100%25' height='100%25' fill='%230f172a'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='middle' text-anchor='middle' fill='%2338bdf8' font-size='44' font-family='sans-serif'%3ESharePro%3C/text%3E%3C/svg%3E" />
+  <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='630' viewBox='0 0 1200 630'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23ff6b6b'/%3E%3Cstop offset='45%25' stop-color='%23c84b9d'/%3E%3Cstop offset='100%25' stop-color='%236d5dfc'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1200' height='630' fill='%230b1120'/%3E%3Ccircle cx='600' cy='250' r='115' fill='url(%23g)'/%3E%3Cpath d='M550 232h68v-28l48 44-48 44v-28h-68z' fill='%23fff'/%3E%3Cpath d='M650 278h-68v28l-48-44 48-44v28h68z' fill='%23fff' opacity='0.88'/%3E%3Ctext x='600' y='455' text-anchor='middle' fill='%23f8fafc' font-size='64' font-weight='700' font-family='system-ui,sans-serif'%3ESharePro%3C/text%3E%3C/svg%3E" />
 
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230ea5e9'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' fill='white' font-size='32' font-family='sans-serif'%3ES%3C/text%3E%3C/svg%3E" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23ff6b6b'/%3E%3Cstop offset='50%25' stop-color='%23c84b9d'/%3E%3Cstop offset='100%25' stop-color='%236d5dfc'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='128' height='128' rx='32' fill='url(%23g)'/%3E%3Cpath d='M34 54h40V38l24 24-24 24V70H34z' fill='%23fff'/%3E%3Cpath d='M94 74H54v16L30 66l24-24v16h40z' fill='%23fff' opacity='0.85'/%3E%3C/svg%3E" />
 
   <style>
     :root {
@@ -22,14 +22,13 @@
       --card: #111827;
       --text: #f8fafc;
       --muted: #94a3b8;
-      --accent: #38bdf8;
-      --accent-2: #0284c7;
       --border: rgba(148, 163, 184, 0.18);
+      --brand-grad: linear-gradient(135deg, #ff6b6b 0%, #c84b9d 52%, #6d5dfc 100%);
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Bengali", sans-serif;
-      background: radial-gradient(circle at top, #172554 0%, var(--bg) 55%);
+      background: radial-gradient(circle at top, #2a1846 0%, var(--bg) 58%);
       color: var(--text);
       min-height: 100vh;
       display: grid;
@@ -41,21 +40,32 @@
       max-width: 540px;
       background: color-mix(in srgb, var(--card) 92%, transparent);
       border: 1px solid var(--border);
-      border-radius: 24px;
-      padding: 32px;
+      border-radius: 26px;
+      padding: 36px 32px;
+      text-align: center;
       box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .logo-wrap {
+      width: 104px;
+      height: 104px;
+      margin: 0 auto 18px;
+      border-radius: 999px;
+      background: var(--brand-grad);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 14px 34px rgba(200, 75, 157, 0.35);
     }
     .badge {
       display: inline-block;
       font-size: 12px;
       padding: 6px 12px;
       border-radius: 999px;
-      background: rgba(56, 189, 248, 0.14);
-      color: var(--accent);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      margin-bottom: 16px;
+      background: rgba(200, 75, 157, 0.16);
+      color: #f5a3d8;
+      border: 1px solid rgba(245, 163, 216, 0.28);
+      margin-bottom: 12px;
     }
-    h1 { font-size: 30px; margin-bottom: 10px; }
+    h1 { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 10px; }
     p { color: var(--muted); line-height: 1.65; margin-bottom: 24px; }
     .meta {
       display: grid;
@@ -64,21 +74,19 @@
       margin-bottom: 24px;
     }
     .meta div {
-      background: rgba(15, 23, 42, 0.7);
+      background: rgba(15, 23, 42, 0.72);
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 12px;
-      text-align: center;
     }
     .meta strong { display: block; font-size: 15px; color: var(--text); }
     .meta span { font-size: 12px; color: var(--muted); }
     .btn {
       display: block;
       width: 100%;
-      text-align: center;
       text-decoration: none;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      color: #04101d;
+      background: var(--brand-grad);
+      color: #ffffff;
       font-weight: 700;
       padding: 15px 20px;
       border-radius: 14px;
@@ -89,12 +97,18 @@
       margin-top: 16px;
       font-size: 13px;
       color: var(--muted);
-      text-align: center;
     }
   </style>
 </head>
 <body>
   <main class="card">
+    <div class="logo-wrap" aria-hidden="true">
+      <svg width="56" height="56" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12 24H36V14L52 27L36 40V30H12V24Z" fill="#FFFFFF"/>
+        <path d="M52 40H28V50L12 37L28 24V34H52V40Z" fill="#FFFFFF" fill-opacity="0.86"/>
+      </svg>
+    </div>
+
     <span class="badge">Latest Release</span>
     <h1>SharePro</h1>
     <p>দ্রুত ফাইল শেয়ারিং ও দৈনন্দিন কাজের জন্য তৈরি হালকা Android অ্যাপ। নিচের বাটন থেকে সরাসরি APK ডাউনলোড করো।</p>
